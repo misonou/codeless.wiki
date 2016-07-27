@@ -1,4 +1,4 @@
-Welcome to the codeless wiki!
+For extensive explanation for each class and method, refer to the XML documentation generated.
 
 # Topics
 
