@@ -7,23 +7,23 @@ each content type on SharePoint sites with these capabilities:
 
 ## Creating a model class
 
-SharePoint content type is associated to a model class by SPContentTypeAttribute. The attribute defined base content type and a unique content type ID. 
+SharePoint content type is associated to a model class by an `SPContentTypeAttribute` attribute. 
+The attribute defined base content type and a unique content type ID. 
 
-The following defines a custom content type base on built-in Announcement content type, named “My Announcement” and has the content type ID “0x0104005A132C01F46341319BBA6C776A2D9D32”.
+The following defines a custom content type base on built-in Announcement content type, 
+named “My Announcement” and has the content type ID “`0x01005A132C01F46341319BBA6C776A2D9D32`”.
 
 ```C#
-[SPContentType(SPBuiltInContentTypeIdString.Announcement, 
-	"5A132C01F46341319BBA6C776A2D9D32",
+[SPContentType("0x01005A132C01F46341319BBA6C776A2D9D32",
 	"My Announcement")]
 public class Announcement : SPModel {
 }
 ```
 
-SharePoint columns are specified by subclasses of `SPFieldAttribute`.
+SharePoint columns are specified by derived classes of the `SPFieldAttribute` attribute class.
 
 ```C#
-[SPContentType(SPBuiltInContentTypeIdString.Announcement, 
-	"5A132C01F46341319BBA6C776A2D9D32",
+[SPContentType("0x01005A132C01F46341319BBA6C776A2D9D32",
 	"My Announcement")]
 public class Announcement : SPModel {
     [SPTextField("MyRichDescription", Title = "Description")]
@@ -33,6 +33,37 @@ public class Announcement : SPModel {
     }
 }
 ```
+
+For most cases, if the getter or setter is just simple data read/write to the specified field,
+you can mark both the class and the property to be `abstract`. The library will take care for you.
+
+```C#
+[SPContentType(SPBuiltInContentTypeIdString.Announcement, 
+	"5A132C01F46341319BBA6C776A2D9D32",
+	"My Announcement")]
+public abstract class Announcement : SPModel {
+    [SPTextField("MyRichDescription", Title = "Description")]
+    public abstract string Description { get; set; }
+}
+```
+
+## Deriving model class
+
+Child content type can be described by a derived class of the parent model class with
+a partial content type ID that will be appended to the parent contnet type ID.
+
+```C#
+[SPContentType("5A132C01F46341319BBA6C776A2D9D32",
+	"Special Announcement")]
+public class SpecialAnnouncement : Announcement {
+    // more properties
+}
+```
+
+## Interfaces
+
+Interfaces implemented by the model class are also recognized. Interfaces are
+useful when querying a bunch of content types with similar fields.
 
 ## Event receivers
 
@@ -46,3 +77,15 @@ public class Announcement : SPModel {
     }
 }
 ```
+
+## Provisioning
+
+The defined content type can be provisioned to a SharePoint site by calling `SPModel.Provision()`.
+
+```C#
+SPModel.Provision(typeof(Announcement), SPContext.Current.Web, "Lists/Announcement");
+```
+
+If the described content type already exists in the SharePoint site, the content type will be synced when:
+- `SPModel.Provision()` is called explicitly; or
+- in each app domain the model class is used for the first time on the target SharePoint site.
