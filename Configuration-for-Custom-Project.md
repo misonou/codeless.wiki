@@ -54,9 +54,29 @@ The following attributes can be decorated on the properties:
 If `DefaultValueAttribute` is decorated, the list item representing that property will have the
 default value assigned when created, or restored when user re-checked the **Use Default Value** on the list item.
 
+## Separate different configurations
+
+There may be needs to store configurations of different kinds in different location, 
+or to have different permissions.
+
+You can define your custom provider to get maximum control to the list created for a specific class
+containing certain configuration entries.
+
+```C#
+[SiteConfigProvider(typeof(CustomSiteConfigProvider))]
+public class CmsConfiguration : SiteConfig<CmsConfiguration> {
+    private class CustomSiteConfigProvider : SiteConfigProvider {
+        protected override SPListAttribute InitializeListSettings(SPListAttribute attribute) {
+            attribute.Title = "Custom Configurations";
+            attribute.Url = "Lists/CustomConfig";
+            return attribute;
+        }
+    }
+}
+```
+
 ## Additional support
 
 Since SharePoint is too smart on dealing URLs that appears in list item (mainly for interoperability between
 request to different zones), the configuration list is crafted so that the URLs stored in the list item
 will remain constant whenever which zone visiter is requesting.
-
