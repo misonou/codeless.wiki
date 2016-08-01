@@ -1,6 +1,12 @@
-By default the library uses model-first design strategy.
+Traditionally content can be modeled on SharePoint by deploying XML files through SharePoint solutions
+that contains schema elements such as `<Field>` and `<ContentType>`.
 
-You can design a content type by creating the model class first. The column and content type creation and syndication will all be handled by the library.
+The library has put the model-first idea onto SharePoint where your model classes would be
+the single source of content definition.
+
+The library creates or updates fields and content types on SharePoint that can be mapped to the model classes.
+The provisioning engine takes care of all the tedious and tricky parts and even allows
+dynamic customizations to the fields or content types to make codes and packages more flexible.
 
 ## Provisioning content types
 
