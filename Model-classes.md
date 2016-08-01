@@ -15,6 +15,9 @@ to create or update content types, columns, and lists defined by the model class
 
 ## Creating the first model class
 
+To create a model class it is just as simple as decorating a derived class from `SPModel` with
+an `SPContentTypeAttribute` attribute.
+
 ```C#
 [SPContentType("0x01005A132C01F46341319BBA6C776A2D9D32", "Announcement")]
 public class Announcement : SPModel {
