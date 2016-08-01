@@ -1,6 +1,18 @@
-Codeless library provides a base class to create strongly-typed data model for 
-each content type on SharePoint sites with these capabilities:
+The library provides a way to model your content with model classes that associate with
+content types and columns in SharePoint.
 
-- Content type inheritance
-- Content type interfacing
-- On-the-fly update to columns, content types and lists on SharePoint sites
+Compared with other model-first framework, considering the content nature on SharePoint,
+the library delivers more features such as: 
+
+- Supports model class inheritance
+- Supports modeling with interfaces
+- Supports events
+
+In addition, the library features provisioning and syndication on model classes, that is,
+to create or update content types, columns, and lists defined by the model classes.
+
+```C#
+[SPContentType("0x01005A132C01F46341319BBA6C776A2D9D32", "Announcement")]
+public class Announcement : SPModel {
+}
+```
