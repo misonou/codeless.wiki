@@ -38,7 +38,7 @@ to subscribers. For example to filter changes on list item:
 
 ```C#
 public override class CustomChangeMonitor : SPChangeMonitor {
-    protected virtual bool ShouldNotify(SPChangeItem change) {
+    protected override bool ShouldNotify(SPChangeItem change) {
          return MyCustomLogic(change);
     }
 }
