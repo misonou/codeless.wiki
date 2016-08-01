@@ -1,5 +1,8 @@
+By default the library uses model-first design strategy.
 
-## Provisioning
+You can design a content type by creating the model class first. The column and content type creation and syndication will all be handled by the library.
+
+## Provisioning content types
 
 The defined content type can be provisioned to a SharePoint site by calling `SPModel.Provision()`.
 
@@ -10,6 +13,10 @@ SPModel.Provision(typeof(Announcement), SPContext.Current.Web, "Lists/Announceme
 If the described content type already exists in the SharePoint site, the content type will be synced when:
 - `SPModel.Provision()` is called explicitly; or
 - in each app domain the model class is used for the first time on the target SharePoint site.
+
+## Creating lists
+
+## Customizations
 
 ## Working with built-in or third-party content type
 
