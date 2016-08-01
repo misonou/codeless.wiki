@@ -8,10 +8,13 @@ the library delivers more features such as:
 - Supports modeling with interfaces
 - Supports events
 
-## Model-first design
+## Single source of content definition
 
-In addition, the library features provisioning and syndication on model classes, that is,
-to create or update content types, columns, and lists defined by the model classes.
+Traditionally content can be modeled on SharePoint by deploying XML files through SharePoint solutions that contains schema elements such as <Field> and <ContentType>.
+
+The library has put the model-first idea onto SharePoint where your model classes would be the single source of content definition.
+
+The library creates or updates fields and content types on SharePoint that can be mapped to the model classes. The provisioning engine takes care of all the tedious and tricky parts and even allows dynamic customizations to the fields or content types to make codes and packages more flexible.
 
 ## Creating the first model class
 
