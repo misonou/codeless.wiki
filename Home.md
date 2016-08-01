@@ -6,7 +6,7 @@ For extensive explanation for each class and method, refer to the XML documentat
 
 1. **Data query**
    - [Building CAML queries](https://github.com/misonou/codeless/wiki/Building-CAML-queries)
-   - [Querying list items](https://github.com/misonou/codeless/wiki/Querying-list-items)
+   - [Integration with search](https://github.com/misonou/codeless/wiki/Integration-with-search)
 
 1. **[Model classes](https://github.com/misonou/codeless/wiki/Model-classes)**
    - [Model first design](https://github.com/misonou/codeless/wiki/Model-first-design)
