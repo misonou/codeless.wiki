@@ -16,6 +16,8 @@ The library has put the model-first idea onto SharePoint where your model classe
 
 The library creates or updates fields and content types on SharePoint that can be mapped to the model classes. The provisioning engine takes care of all the tedious and tricky parts and even allows dynamic customizations to the fields or content types to make codes and packages more flexible.
 
+For more information on the relations of content types and fields, see [Provisioning](https://github.com/misonou/codeless/wiki/Provisioning).
+
 ## Creating the first model class
 
 To create a model class it is just as simple as decorating a derived class from `SPModel` with
@@ -26,3 +28,5 @@ an `SPContentTypeAttribute` attribute.
 public class Announcement : SPModel {
 }
 ```
+
+Continue reading on [creating model classes](https://github.com/misonou/codeless/wiki/Creating-a-model-class).
