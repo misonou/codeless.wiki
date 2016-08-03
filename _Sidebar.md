@@ -8,8 +8,8 @@
    - [Creating a model class](https://github.com/misonou/codeless/wiki/Creating-a-model-class)
    - [Provisioning](https://github.com/misonou/codeless/wiki/Provisioning)
    - [Querying models](https://github.com/misonou/codeless/wiki/Querying-models)
-   - [Model events](https://github.com/misonou/codeless/wiki/Model-events)
-   - [Custom model manager classes](https://github.com/misonou/codeless/wiki/Custom-model-manager-classes)
+   - [Handling events](https://github.com/misonou/codeless/wiki/Handling-events)
+   - [Writing custom manager classes](https://github.com/misonou/codeless/wiki/Writing-custom-manager-classes)
 
 1. **Other features**
    - [Storing configuration](https://github.com/misonou/codeless/wiki/Storing-configuration)
