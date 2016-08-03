@@ -7,7 +7,7 @@
 1. **[Model classes](https://github.com/misonou/codeless/wiki/Model-classes)**
    - [Creating a model class](https://github.com/misonou/codeless/wiki/Creating-a-model-class)
    - [Provisioning](https://github.com/misonou/codeless/wiki/Provisioning)
-   - [Querying model classes](https://github.com/misonou/codeless/wiki/Querying-model-classes)
+   - [Querying models](https://github.com/misonou/codeless/wiki/Querying-models)
    - [Model events](https://github.com/misonou/codeless/wiki/Model-events)
    - [Custom model manager classes](https://github.com/misonou/codeless/wiki/Custom-model-manager-classes)
 
