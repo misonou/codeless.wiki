@@ -6,7 +6,7 @@
 
 1. **[Model classes](https://github.com/misonou/codeless/wiki/Model-classes)**
    - [Creating a model class](https://github.com/misonou/codeless/wiki/Creating-a-model-class)
-   - [Single source of content definition](https://github.com/misonou/codeless/wiki/Single-source-of-content-definition)
+   - [Provisioning](https://github.com/misonou/codeless/wiki/Provisioning)
    - [Querying model classes](https://github.com/misonou/codeless/wiki/Querying-model-classes)
    - [Model events](https://github.com/misonou/codeless/wiki/Model-events)
    - [Custom model manager classes](https://github.com/misonou/codeless/wiki/Custom-model-manager-classes)
