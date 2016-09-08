@@ -2,7 +2,7 @@ For extensive explanation for each class and method, refer to the XML documentat
 
 # Topics
 
-1. **Getting started**
+1. **[Getting started](https://github.com/misonou/codeless/wiki/Getting-Started)**
 
 1. **Data query**
    - [Building CAML queries](https://github.com/misonou/codeless/wiki/Building-CAML-queries)
