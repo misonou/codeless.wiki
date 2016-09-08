@@ -2,7 +2,7 @@
 
 Run the following command in the Package Manager Console:
 
-PM> Install-Package Codeless.SharePoint
+`PM> Install-Package Codeless.SharePoint`
 
 Or download from [NuGet Gallery](https://nuget.org/packages/Codeless.SharePoint).
 
