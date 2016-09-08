@@ -109,3 +109,33 @@ will produce when calling `ToString`:
 ## Placeholder and data binding
 
 ## Parsing expressions
+
+Existing CAML expression string can be parsed into `CamlExpression` objects 
+for further operation.
+
+It is common to apply conditions that are compulsory to those dynamic conditions,
+for instance from user input:
+
+```C#
+string userCond = "<Gt><FieldRef Name=\"Date\"/><Value Type=\"DateTime\"><Now /></Value></Gt>";
+CamlExpression enabledCond = Caml.Equals("Enabled", true);
+
+Caml.Parse(userCond) + enabledCond;
+```
+
+will produce when calling `ToString`:
+
+```xml
+<And>
+    <Gt>
+        <FieldRef Name="Date" />
+        <Value Type="DateTime">
+            <Now />
+        </Value>
+    </Gt>
+    <Eq>
+        <FieldRef Name="Enabled" />
+        <Value Type="Integer">1</Value>
+    </Eq>
+</And>
+```
