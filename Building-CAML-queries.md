@@ -53,6 +53,26 @@ Type | Field type
 
 > **Note**: The CAML builder does not check against actual field type.
 
+Below is a list of comparison expression method:
+
+Method | Expression
+--- | ---
+`Equals`<br>`LookupIdEquals` | `<Eq>...</Eq>`
+`NotEquals`<br>`LookupIdNotEquals` | `<Neq>...</Neq>`
+`GreaterThanOrEqual` | `<Geq>...</Geq>`
+`GreaterThan` | `<Gt>...</Gt>`
+`LessThanOrEqual` | `<Leq>...</Leq>`
+`LessThan` | `<Lt>...</Lt>`
+`EqualsAny`<br>`LookupIdEqualsAny` | `<In>...</In>`
+`NotEqualsAny`<br>`LookupIdNotEqualsAny` | `<Not><In>...</In></Not>`
+`Includes`<br>`LookupIdIncludes` | `<Includes>...</Includes>`
+`NotIncludes`<br>`LookupIdNotIncludes` | `<NotIncludes>...</NotIncludes>`
+`Membership` | `<Membership>...</Membership>`
+`IsNull` | `<IsNull>...</IsNull>`
+`IsNotNull` | `<IsNotNull>...</IsNotNull>`
+`BeginsWith`<br>`OfContentType` | `<BeginsWith>...</BeginsWith>`
+`Contains` | `<Contains>...</Contains>`
+
 ## Composite expressions
 
 Composite expressions can be joined together by `<And>` or `<Or>` or be negated by `<Not>`
@@ -79,11 +99,9 @@ will produce when calling `ToString`:
 </Or>
 ```
 
-## Special expressions
+## Ordering and grouping expressions
 
-There are methods for creating expressions other than comparison expression.
-
-Expressions that appear in `<OrderBy>`, `<GroupBy>` and `<Query>` are also supported
+Expressions that appear in `<OrderBy>`, `<GroupBy>` are also supported
 and they can be joined to `<Where>` part by correctly wrapping them.
 
 ```C#
@@ -106,7 +124,15 @@ will produce when calling `ToString`:
 </Query>
 ```
 
-## Placeholder and data binding
+## Special expressions
+
+There are three special expressions for consistent handling on all possible conditions:
+
+Expression | AND `x` | OR `x` | NOT
+--- | --- | --- | ---
+`Caml.Empty` | `x` | `x` | self
+`Caml.True` | `x` | self | `False`
+`Caml.False` | self | `x` | `True`
 
 ## Parsing expressions
 
