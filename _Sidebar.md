@@ -2,6 +2,7 @@
 
 1. **Data query**
    - [Building CAML queries](https://github.com/misonou/codeless/wiki/Building-CAML-queries)
+   - [Field data adapters](https://github.com/misonou/codeless/wiki/Field-data-adapters)
    - [Integration with search](https://github.com/misonou/codeless/wiki/Integration-with-search)
 
 1. **[Model classes](https://github.com/misonou/codeless/wiki/Model-classes)**
