@@ -1,12 +1,12 @@
 When declaring properties on the model class, make sure the attribute type and property type
 matches with the field type.
 
-When getting or setting values on properties that does not match with the 
+> **Note**: When getting or setting values on properties that does not match with the 
 field types of corresponding fields, the adapter will to parse the value in the retrieved format.
 However, it is advised to keep field type, attribute type and property type in sync.
 
 Field Type | Attribute Type | Property Type | Adapter Method
----|---|---|---
+--- | --- | --- | ---
 Integer | `SPIntegerFieldAttribute` | `int` | `GetInteger`
 Number | `SPNumberFieldAttribute` | `double` | `GetDouble`
 Currency | `SPCurrencyFieldAttribute` | `double` | `GetDouble`
