@@ -16,7 +16,7 @@
    - [Inheritance and interfacing](https://github.com/misonou/codeless/wiki/Inheritance-and-interfacing)
    - [Handling events](https://github.com/misonou/codeless/wiki/Handling-events)
    - [Customization on provision](https://github.com/misonou/codeless/wiki/Customization-on-provision)
-   - [Writing custom manager classes](https://github.com/misonou/codeless/wiki/Writing-custom-manager-classes
+   - [Writing custom manager classes](https://github.com/misonou/codeless/wiki/Writing-custom-manager-classes)
 
 1. **Other features**
    - [Storing configuration](https://github.com/misonou/codeless/wiki/Storing-configuration)
