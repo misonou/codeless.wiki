@@ -1,6 +1,6 @@
 1. **[Getting started](https://github.com/misonou/codeless/wiki/Getting-Started)**
 
-1. **Data query**
+1. **Working with list items**
    - [Building CAML queries](https://github.com/misonou/codeless/wiki/Building-CAML-queries)
    - [Field data adapters](https://github.com/misonou/codeless/wiki/Field-data-adapters)
    - [Integration with search](https://github.com/misonou/codeless/wiki/Integration-with-search)
