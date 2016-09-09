@@ -3,17 +3,17 @@
 1. **Working with list items**
    - [Building CAML queries](https://github.com/misonou/codeless/wiki/Building-CAML-queries)
    - [Field data adapters](https://github.com/misonou/codeless/wiki/Field-data-adapters)
-   - [Integration with search](https://github.com/misonou/codeless/wiki/Integration-with-search)
+   - [Search integration](https://github.com/misonou/codeless/wiki/Search-integration)
 
 1. **[Model classes](https://github.com/misonou/codeless/wiki/Model-classes)**
-   - [Creating a model class](https://github.com/misonou/codeless/wiki/Creating-a-model-class)
+   - [Creating model classes](https://github.com/misonou/codeless/wiki/Creating-model-classes)
    - [Defining columns](https://github.com/misonou/codeless/wiki/Defining-columns)
    - [Provisioning](https://github.com/misonou/codeless/wiki/Provisioning)
    - [Querying models](https://github.com/misonou/codeless/wiki/Querying-models)
    - [LINQ support](https://github.com/misonou/codeless/wiki/LINQ-support)
    - [Creating and updating models](https://github.com/misonou/codeless/wiki/Creating-and-updating-models)
 
-1. **Advanced model classes usage**
+1. **Advanced model class usage**
    - [Inheritance and interfacing](https://github.com/misonou/codeless/wiki/Inheritance-and-interfacing)
    - [Handling events](https://github.com/misonou/codeless/wiki/Handling-events)
    - [Customization on provision](https://github.com/misonou/codeless/wiki/Customization-on-provision)
