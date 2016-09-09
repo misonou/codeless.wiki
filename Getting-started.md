@@ -8,6 +8,11 @@ Run the following command in the Package Manager Console:
 
 Or download from [NuGet Gallery](https://nuget.org/packages/Codeless.SharePoint).
 
+SharePoint Version | Latest Package Version
+---|---
+SharePoint 2013 | v15.0.371
+SharePoint 2010 | v14.0.371
+
 ### Install on SharePoint farm
 
 ```
