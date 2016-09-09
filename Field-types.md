@@ -31,3 +31,31 @@ regardless of the field types.
 
 When such association is encountered, the built-in or third-party columns will not be modified
 in site or web level.
+
+```C#
+[SPContentType(...)]
+public abstract class MyItem : SPModel {
+    // "Title" column is a built-in column
+    // use `SPBuiltInFieldAttribute` even though we know it is a Text column
+    
+    // set "Title" column in this content type as a required column
+    // this only affects "Title" column under lists that 
+    // are provisioned with this content type
+    // the site column definition of the "Title" column is unchanged
+    [SPBuiltInField(BuiltInFieldNames.Title,
+         Required = SPOption.True)]
+    public abstract string Title { get; set; }
+}
+```
+
+## Form Visibility
+
+This refers to on which forms the column is visible to users.
+
+Value | Display Form | Edit Form | New Form | Version History
+--- | --- | --- | --- | ---
+`Visible` | Yes | Yes | Yes | Yes
+`ExceptEditForm` | Yes | No | Yes | Yes
+`ExceptNewForm` | Yes | Yes | No | Yes
+`DisplayOnly` | Yes | No | No | Yes
+`Hidden` | No | No | No | No
