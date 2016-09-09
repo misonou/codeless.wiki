@@ -33,3 +33,6 @@ public abstract class Announcement : SPModel {
     public abstract string Description { get; set; }
 }
 ```
+
+> **Note**: Model is also possible for built-in or third-party content types.
+  For information see [here](https://github.com/misonou/codeless/wiki/Provisioning#working-with-built-in-or-third-party-content-type).
