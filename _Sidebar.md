@@ -12,7 +12,7 @@
    - [LINQ support](https://github.com/misonou/codeless/wiki/LINQ-support)
    - [Creating and updating models](https://github.com/misonou/codeless/wiki/Creating-and-updating-models)
 
-1. **Advanced usage**
+1. **Advanced model classes usage**
    - [Inheritance and interfacing](https://github.com/misonou/codeless/wiki/Inheritance-and-interfacing)
    - [Handling events](https://github.com/misonou/codeless/wiki/Handling-events)
    - [Customization on provision](https://github.com/misonou/codeless/wiki/Customization-on-provision)
