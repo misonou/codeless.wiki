@@ -7,12 +7,16 @@
 1. **[Model classes](https://github.com/misonou/codeless/wiki/Model-classes)**
    - [Creating a model class](https://github.com/misonou/codeless/wiki/Creating-a-model-class)
    - [Defining columns](https://github.com/misonou/codeless/wiki/Defining-columns)
-   - [Complex model class](https://github.com/misonou/codeless/wiki/Complex-model-class)
    - [Provisioning](https://github.com/misonou/codeless/wiki/Provisioning)
    - [Querying models](https://github.com/misonou/codeless/wiki/Querying-models)
    - [LINQ support](https://github.com/misonou/codeless/wiki/LINQ-support)
+   - [Creating and updating models](https://github.com/misonou/codeless/wiki/Creating-and-updating-models)
+
+1. **Advanced usage**
+   - [Inheritance and interfacing](https://github.com/misonou/codeless/wiki/Inheritance-and-interfacing)
    - [Handling events](https://github.com/misonou/codeless/wiki/Handling-events)
-   - [Writing custom manager classes](https://github.com/misonou/codeless/wiki/Writing-custom-manager-classes)
+   - [Customization on provision](https://github.com/misonou/codeless/wiki/Customization-on-provision)
+   - [Writing custom manager classes](https://github.com/misonou/codeless/wiki/Writing-custom-manager-classes
 
 1. **Other features**
    - [Storing configuration](https://github.com/misonou/codeless/wiki/Storing-configuration)
