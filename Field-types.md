@@ -23,3 +23,11 @@ User | `SPUserFieldAttribute` | `SPPrincipal`<br>`IList<SPPrincipal>`<br>`ReadOn
 Taxonomy | `TaxonomyFieldAttribute` | `Term`<br>`IList<Term>`<br>`ReadOnlyCollection<Term>` | `GetTaxonomy`<br>`GetTaxonomyMulti`<br>`GetTaxonomyMultiReadOnly`
 HTML | `PublishingHtmlFieldAttribute` | `string` | `GetString`
 Image | `PublishingImageFieldAttribute` | `string` | `GetString`
+
+## Built-in or third-party columns
+
+When associating built-in or third-party columns, use `SPBuiltInFieldAttribute` as the attribute type
+regardless of the field types.
+
+When such association is encountered, the built-in or third-party columns will not be modified
+in site or web level.
