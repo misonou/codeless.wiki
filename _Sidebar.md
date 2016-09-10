@@ -5,11 +5,12 @@
    - [Field data adapters](https://github.com/misonou/codeless/wiki/Field-data-adapters)
    - [Search integration](https://github.com/misonou/codeless/wiki/Search-integration)
 
-1. **[Model classes](https://github.com/misonou/codeless/wiki/Model-classes)**
-   - [Creating model classes](https://github.com/misonou/codeless/wiki/Creating-model-classes)
-   - [Defining columns](https://github.com/misonou/codeless/wiki/Defining-columns)
-   - [Defining lists](https://github.com/misonou/codeless/wiki/Defining-lists)
+1. **[Model class](https://github.com/misonou/codeless/wiki/Model-class)**
+   - [Defining content type](https://github.com/misonou/codeless/wiki/Defining-content-type)
+   - [Defining column](https://github.com/misonou/codeless/wiki/Defining-column)
+   - [Defining list](https://github.com/misonou/codeless/wiki/Defining-list)
    - [Provisioning](https://github.com/misonou/codeless/wiki/Provisioning)
+   - [Built-in or third-party content type](https://github.com/misonou/codeless/wiki/Built-in-or-third-party-content-type)
    - [Querying models](https://github.com/misonou/codeless/wiki/Querying-models)
    - [LINQ support](https://github.com/misonou/codeless/wiki/LINQ-support)
    - [Creating and updating models](https://github.com/misonou/codeless/wiki/Creating-and-updating-models)
