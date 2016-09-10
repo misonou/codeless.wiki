@@ -1,3 +1,33 @@
+SharePoint columns are specified by annotating properties with 
+derived classes of the `SPFieldAttribute` attribute class.
+
+To implement the property use data getter and setter methods provided
+by the protected member `SPModel.Adapter`:
+
+```C#
+[SPContentType("0x01005A132C01F46341319BBA6C776A2D9D32", "Announcement")]
+public class Announcement : SPModel {
+    [SPTextField("MyRichDescription", Title = "Description")]
+    public string Description {
+      	get { return Adapter.GetString("MyRichDescription"); }
+        set { Adapter.SetString("MyRichDescription", value); }
+    }
+}
+```
+
+For most cases, if the getter or setter is just simple data read/write to the specified field,
+you can mark both the class and the property to be `abstract`. The library will take care for you.
+
+```C#
+[SPContentType("0x01005A132C01F46341319BBA6C776A2D9D32", "Announcement")]
+public abstract class Announcement : SPModel {
+    [SPTextField("MyRichDescription", Title = "Description")]
+    public abstract string Description { get; set; }
+}
+```
+
+## Choosing attribute and property type
+
 When declaring properties on the model class, make sure the attribute type and property type
 matches with the field type.
 
