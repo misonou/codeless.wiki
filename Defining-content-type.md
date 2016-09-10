@@ -10,5 +10,5 @@ public class Announcement : SPModel {
 }
 ```
 
-> **Note**: Model is also possible for built-in or third-party content types.
-  For information see [here](https://github.com/misonou/codeless/wiki/Provisioning#working-with-built-in-or-third-party-content-type).
+> **Note**: It is also possible to describe built-in or third-party content types using models.
+  For information see [Built-in or third-party content type](https://github.com/misonou/codeless/wiki/Built-in-or-third-party-content-type).
