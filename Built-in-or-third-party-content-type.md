@@ -1,6 +1,8 @@
-In case you need to deal with OOTB content types shipped with SharePoint, or 
-content type deployed by other solutions, you may set `ExternalContentType` to `true`
-to suppress provisioning of the specified content type.
+Model class can also be used to describe OOTB content types or content type deployed by other solutions, 
+such that implementations in the project overall are more consistent.
+
+Set `SPContentTypeAttribute.ExternalContentType` to `true` and the library
+will keep that content type untouched during provisioning.
 
 ```C#
 [SPContentType("0x0108", 01, "", ExternalContentType = true)]
