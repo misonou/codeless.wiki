@@ -29,4 +29,4 @@ public class Announcement : SPModel {
 }
 ```
 
-Continue reading on [creating model classes](https://github.com/misonou/codeless/wiki/Creating-model-classes).
+Continue reading on [Defining content type](https://github.com/misonou/codeless/wiki/Defining-content-type).
