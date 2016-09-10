@@ -1,20 +1,24 @@
-The library provides a way to model your content with model classes that associate with
-content types and columns in SharePoint.
+The library provides a way to describe your content with model class that 
+represents content types and columns in SharePoint sites.
 
-Compared with other SharePoint model framework, considering the content nature on SharePoint,
-the library delivers more features such as: 
+Compared with other SharePoint frameworks, the library delivers extra features such as: 
 
-- Supports model class inheritance
-- Supports modeling with interfaces
-- Supports events
+- Code-first content type design
+- Supports content type inheritance
+- Supports model interfacing 
+- Ability to handle item events per content type
 
-## Single source of content definition
+## Code-first content type design
 
-Traditionally content can be modeled on SharePoint by deploying XML files through SharePoint solutions that contains schema elements such as <Field> and <ContentType>.
+Traditionally content types are deployed to SharePoint sites using XML definitions 
+through SharePoint solutions and features.
 
-The library has put the model-first idea onto SharePoint where your model classes would be the single source of content definition.
+The library has put the code-first idea onto SharePoint where your model classes 
+describe the creations of content types, fields, and even lists and views.
+Then the library will create all the things needed when provisioning to SharePoint sites.
 
-The library creates or updates fields and content types on SharePoint that can be mapped to the model classes. The provisioning engine takes care of all the tedious and tricky parts and even allows dynamic customizations to the fields or content types to make codes and packages more flexible.
+The library also handles any modifications to already deployed content types, fields and others
+and takes care of the tedious parts.
 
 For more information on the relations of content types and fields, see [Provisioning](https://github.com/misonou/codeless/wiki/Provisioning).
 
