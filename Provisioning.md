@@ -1,12 +1,8 @@
-Traditionally content can be modeled on SharePoint by deploying XML files through SharePoint solutions
-that contains schema elements such as `<Field>` and `<ContentType>`.
+Traditionally content types are deployed to SharePoint sites using XML definitions through SharePoint solutions and features.
 
-The library has put the model-first idea onto SharePoint where your model classes would be
-the single source of content definition.
+The library has put the code-first idea onto SharePoint where your model classes describe the creations of content types, fields, and even lists and views. Then the library will create all the things needed when provisioning to SharePoint sites.
 
-The library creates or updates fields and content types on SharePoint that can be mapped to the model classes.
-The provisioning engine takes care of all the tedious and tricky parts and even allows
-dynamic customizations to the fields or content types to make codes and packages more flexible.
+The library also handles any modifications to already deployed content types, fields and others and takes care of the tedious parts.
 
 ## Provisioning content types
 
