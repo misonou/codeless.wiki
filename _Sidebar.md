@@ -8,6 +8,7 @@
 1. **[Model classes](https://github.com/misonou/codeless/wiki/Model-classes)**
    - [Creating model classes](https://github.com/misonou/codeless/wiki/Creating-model-classes)
    - [Defining columns](https://github.com/misonou/codeless/wiki/Defining-columns)
+   - [Defining lists](https://github.com/misonou/codeless/wiki/Defining-lists)
    - [Provisioning](https://github.com/misonou/codeless/wiki/Provisioning)
    - [Querying models](https://github.com/misonou/codeless/wiki/Querying-models)
    - [LINQ support](https://github.com/misonou/codeless/wiki/LINQ-support)
