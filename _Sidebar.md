@@ -2,7 +2,7 @@
 
 1. **Working with list items**
    - [Building CAML queries](https://github.com/misonou/codeless/wiki/Building-CAML-queries)
-   - [Field data adapters](https://github.com/misonou/codeless/wiki/Field-data-adapters)
+   - [Accessing item data](https://github.com/misonou/codeless/wiki/Accessing-item-data)
    - [Search integration](https://github.com/misonou/codeless/wiki/Search-integration)
 
 1. **[Model class](https://github.com/misonou/codeless/wiki/Model-class)**
