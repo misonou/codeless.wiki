@@ -12,3 +12,5 @@ public class Announcement : SPModel {
 
 > **Note**: It is also possible to describe built-in or third-party content types using models.
   For information see [Built-in or third-party content type](https://github.com/misonou/codeless/wiki/Built-in-or-third-party-content-type).
+
+Next you would [define columns](https://github.com/misonou/codeless/wiki/Defining-column) in the content type.
