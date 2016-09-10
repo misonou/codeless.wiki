@@ -35,4 +35,4 @@ SPModelManager<MyItem> manager = new SPModelManager<MyItem>(SPContext.Current.We
 manager.Query().Where(v => v.Title == "Sample Item");
 ```
 
-See more details on LINQ support.
+See more details on [LINQ support](https://github.com/misonou/codeless/wiki/LINQ-support).
