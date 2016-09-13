@@ -7,7 +7,6 @@ For extensive explanation for each class and method, refer to the XML documentat
 1. **Working with list items**
    - [Building CAML queries](https://github.com/misonou/codeless/wiki/Building-CAML-queries)
    - [Accessing item data](https://github.com/misonou/codeless/wiki/Accessing-item-data)
-   - [Search integration](https://github.com/misonou/codeless/wiki/Search-integration)
 
 1. **[Model class](https://github.com/misonou/codeless/wiki/Model-class)**
    - [Defining content type](https://github.com/misonou/codeless/wiki/Defining-content-type)
@@ -28,4 +27,5 @@ For extensive explanation for each class and method, refer to the XML documentat
 1. **Other features**
    - [Storing configuration](https://github.com/misonou/codeless/wiki/Storing-configuration)
    - [Get notified by changes](https://github.com/misonou/codeless/wiki/Get-notified-by-changes)
+   - [Search integration](https://github.com/misonou/codeless/wiki/Search-integration)
    - [Extension methods](https://github.com/misonou/codeless/wiki/Extension-methods)
