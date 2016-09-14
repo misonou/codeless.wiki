@@ -62,3 +62,25 @@ query.Where(v => v.LookupField == anotherModel);
 query.Where(v => v.LookupField.GetMetaData().ID == anotherModel.GetMetaData().ID); 
 query.Where(v => v.MultiLookupField.Contains(anotherModel));
 ```
+
+## Querying property of other types
+
+Properties defined on the model class may return other types that are not associated to any field types
+for high usability.
+
+By default the library does not know how to handle these property types.
+To enable querying on these properties, use the `SPModelQueryPropertyAttribute` attribute class.
+
+```C#
+[SPContentType(...)]
+public abstract class MyItem : SPModel {
+    [SPGuidField("LookupListID")]
+    [SPModelQueryProperty(typeof(SPList), "ID")]
+    public SPList LookupList {
+        get { return this.Adapter.Web.Lists[this.Adapter.GetGuid("LookupListID")]; }
+    }
+}
+
+var manager = new SPModelManager<MyItem>(web)
+manager.Query().Where(x => x.LookupList == list);
+```
