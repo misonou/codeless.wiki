@@ -1,9 +1,10 @@
 If a data model class is created for content type, queries can be done through the `SPModelManager` class.
 
 ```C#
+CamlExpression query = Caml.Equals("Title", "Sample Item");
 SPModelManager<MyItem> manager = new SPModelManager<MyItem>(SPContext.Current.Web);
-SPModelCollection<MyItem> c1 = manager.GetItems(Caml.Equals("Title", "Sample Item"));
-SPModelCollection<MyItem> c2 = manager.GetItems(Caml.Equals("Title", "Sample Item"), "keywords");
+SPModelCollection<MyItem> c1 = manager.GetItems(query);
+SPModelCollection<MyItem> c2 = manager.GetItems(query, "keywords");
 ```
 
 ## Query locations
@@ -26,16 +27,47 @@ Multiple lists of the same base template type | Cross List Query
 Exactly one source list | List Query
 No source list is founded | No Query
 
+## List item metadata
+
+When a model is fetched from SharePoint database, apart from the defined properties,
+there is a numerous of metadata available for the information of the list item.
+
+They are exposed by the `ISPModelMetaData` interface from `SPModel.GetMetaData()`.
+
+Property | Description
+--- | ---
+`ID` | ID of the list item in a particular list
+`UniqueId` | Unique ID of the list item throughout the site collection
+`SiteId` | ID of the site collection which the list item belongs to
+`WebId` | ID of the site which the list item belongs to
+`ListId` | ID of the list which the list item belongs to
+`FileRef` | Server-relative URL of the list item
+`FileLeafRef` | File name of the list item
+`LastModified` | Last modified time of the list item
+`ContentTypeId` | ID of the content type of the list item
+`Version` | Version number of the list item
+`EffectivePermissions` | Permission the user has on the list item
+`CheckOutUserID` | ID of the user who checked out this list item; `0` if it is not checked out
+`HitHighlightSummary` | Only available when the model is returned through a FAST Search query
+
 ## Search integration
 
 Integration with FAST Search is all done by the library. 
-The name of each managed property mapped by FAST Search is automatically mapped with the source SharePoint columns
-by the library. This is no extra efforts needed neither when defining model classes nor querying models.
+This is no extra efforts needed neither when defining model classes nor querying models.
 
 ```C#
-SPModelCollection<MyItem> items = manager.GetItems(Caml.Equals("Title", "Sample Item"), "keywords");
-items[0].Enabled; // library knows it has to look for "EnabledOWSBOOL" column in the result table
+public abstract class MyItem : SPModel {
+    [SPTextField("MyDescription")]
+    public abstract string Description { get; set; }
+}
+
+SPModelCollection<MyItem> items = manager.GetItems(query, "keywords");
+// library knows it has to look for "MyDescriptionOWSTXT" column 
+// because the item is from search result
+Console.Write(items[0].Description);
 ```
+
+See more information on [Search integration](https://github.com/misonou/codeless/wiki/Search-integration).
 
 ## LINQ support
 
