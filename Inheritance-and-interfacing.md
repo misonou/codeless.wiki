@@ -60,7 +60,7 @@ IEnumerable<IHasDate> items = manager.Query().Where(v => v.Date > DateTime.Today
 The library knows to distinguish between items of the two content types and 
 reference different fields for different content types:
 
-```
+```xml
 <Or>
     <And>
         <BeginsWith>
@@ -92,4 +92,19 @@ according to the item content type.
 foreach (IHasDate item in items) {
     if (item is Event) { /* ... */ }
 }
+```
+
+### `SPModelIgnoreAttribute` class
+
+Due to query limitations of SharePoint, lists that contains content types declared by model classes
+with interfaces will have columns from other content types declared with the same interfaces added.
+
+To avoid adding too many unrelated columns for interfaces that are not used in LINQ queries,
+you may annotate them by the `SPModelIgnoreAttribute` attribute class. 
+
+The shipped `ISPModelMetaData` interface is one example.
+
+```C#
+[SPModelIgnore]
+public interface ISPModelMetaData { /* ... */ }
 ```
