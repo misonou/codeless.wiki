@@ -45,7 +45,7 @@ To query against these fields, you can compare them directly by `==` or `!=`, or
 
 ```C#
 // attributes omitted for simplicity
-public abstract MyModel : SPModel {
+public abstract class MyModel : SPModel {
     public abstract SPPrincipal UserField { get; set; }
     public abstract ICollection<PPrincipal> MultiUserField { get; set; }
     public abstract MyModel LookupField { get; set; }
