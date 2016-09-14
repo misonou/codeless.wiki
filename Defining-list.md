@@ -61,6 +61,17 @@ using (SPWeb web = site.OpenWeb()) {
 }
 ```
 
+## Defining document library
+
+For content types inherit from File (`0x0101`), you need to define a document library 
+instead of a simple list.
+
+```C#
+[SPContentType("0x01005A132C01F46341319BBA6C776A2D9D32", "My Content Type")]
+[SPList("", SPListTemplateType.DocumentLibrary)]
+public class MyModel : SPModel { }
+```
+
 ## Defining visible fields on list views
 
 You can specify which columns are visible and their orders on list views (e.g. AllItems.aspx).
