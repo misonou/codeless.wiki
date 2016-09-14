@@ -6,10 +6,10 @@ done with the manager.
 New model instance can be created from `SPModelManager.Create()`:
 
 ```C#
-var manager = new MyModelManager(SPContext.Current.Web);
+var manager = new MyItemManager(SPContext.Current.Web);
 
 // create a new model from the manager
-var newItem = manager.Create<MyModel>();
+var newItem = manager.Create<MyItem>();
 
 // set values to the model
 newItem.Title = "Sample";
@@ -37,7 +37,7 @@ Updates to existing item is also done by calling `SPModelManager.CommitChanges()
 You can also update specifically one item by calling its overload.
 
 ```C#
-var manager = new MyModelManager(SPContext.Current.Web);
+var manager = new MyItemManager(SPContext.Current.Web);
 var items = manager.GetItems();
 
 items[0].Title = "New Title";
@@ -54,7 +54,7 @@ manager.CommitChanges(items[2]); // update only the item at index 2
 Existing item can be deleted by `SPModelManager.Delete()`.
 
 ```C#
-var manager = new MyModelManager(SPContext.Current.Web);
+var manager = new MyItemManager(SPContext.Current.Web);
 var items = manager.GetItems();
 manager.Delete(items[0]);
 ```

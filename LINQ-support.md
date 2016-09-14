@@ -1,10 +1,10 @@
 The `IQueryable` interface of SPModel-to-LINQ can be get by `SPModelManger.Query()` extension method.
 
 ```C#
-SPModelManger<MyModel> manager = new SPModelManger<MyModel>(web);
-IQueryable<MyModel> queryable = manager.Query();
+SPModelManger<MyItem> manager = new SPModelManger<MyItem>(web);
+IQueryable<MyItem> queryable = manager.Query();
 
-foreach (MyModel item in queryable.Where(x => x.Enabled)) {
+foreach (MyItem item in queryable.Where(x => x.Enabled)) {
     // ...
 }
 ``` 
@@ -45,11 +45,11 @@ To query against these fields, you can compare them directly by `==` or `!=`, or
 
 ```C#
 // attributes omitted for simplicity
-public abstract class MyModel : SPModel {
+public abstract class MyItem : SPModel {
     public abstract SPPrincipal UserField { get; set; }
     public abstract ICollection<PPrincipal> MultiUserField { get; set; }
-    public abstract MyModel LookupField { get; set; }
-    public abstract ICollection<MyModel> MultiLookupField { get; set; }
+    public abstract MyItem LookupField { get; set; }
+    public abstract ICollection<MyItem> MultiLookupField { get; set; }
 }
 
 // example of user field

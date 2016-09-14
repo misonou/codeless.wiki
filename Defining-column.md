@@ -5,8 +5,8 @@ To implement the property use data getter and setter methods provided
 by the protected member `SPModel.Adapter`:
 
 ```C#
-[SPContentType("0x01005A132C01F46341319BBA6C776A2D9D32", "Announcement")]
-public class Announcement : SPModel {
+[SPContentType("0x01005A132C01F46341319BBA6C776A2D9D32", "My Item")]
+public class MyItem : SPModel {
     [SPTextField("MyRichDescription", Title = "Description")]
     public string Description {
       	get { return Adapter.GetString("MyRichDescription"); }
@@ -19,8 +19,8 @@ For most cases, if the getter or setter is just simple data read/write to the sp
 you can mark both the class and the property to be `abstract`. The library will take care for you.
 
 ```C#
-[SPContentType("0x01005A132C01F46341319BBA6C776A2D9D32", "Announcement")]
-public abstract class Announcement : SPModel {
+[SPContentType("0x01005A132C01F46341319BBA6C776A2D9D32", "My Item")]
+public class MyItem : SPModel {
     [SPTextField("MyRichDescription", Title = "Description")]
     public abstract string Description { get; set; }
 }
@@ -63,7 +63,7 @@ When such association is encountered, the built-in or third-party columns will n
 in site or web level.
 
 ```C#
-[SPContentType(...)]
+[SPContentType("0x01005A132C01F46341319BBA6C776A2D9D32", "My Item")]
 public abstract class MyItem : SPModel {
     // "Title" column is a built-in column
     // use `SPBuiltInFieldAttribute` even though we know it is a Text column

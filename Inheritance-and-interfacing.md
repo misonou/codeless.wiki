@@ -5,14 +5,14 @@ Child content type can be described by a derived class of the parent model class
 a partial content type ID that will be appended to the parent contnet type ID.
 
 ```C#
-[SPContentType("0x01005A132C01F46341319BBA6C776A2D9D32", "Announcement")]
-public class Announcement : SPModel {
+[SPContentType("0x01005A132C01F46341319BBA6C776A2D9D32", "My Item")]
+public abstract class MyItem : SPModel {
 }
 
-// site content type "Special Announcement" with
+// site content type "My Special Item" with
 // content type ID "0x01005A132C01F46341319BBA6C776A2D9D3200F1808F5A9CB34301A469BCADE0FFC5A6"
-[SPContentType("F1808F5A9CB34301A469BCADE0FFC5A6", "Special Announcement")]
-public class SpecialAnnouncement : Announcement {
+[SPContentType("F1808F5A9CB34301A469BCADE0FFC5A6", "My Special Item")]
+public abstract class MySpecialItem : MyItem {
 }
 ```
 

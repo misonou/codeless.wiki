@@ -12,12 +12,14 @@
    - [Built-in or third-party content type](https://github.com/misonou/codeless/wiki/Built-in-or-third-party-content-type)
    - [Querying models](https://github.com/misonou/codeless/wiki/Querying-models)
    - [LINQ support](https://github.com/misonou/codeless/wiki/LINQ-support)
+   - [List item metadata](https://github.com/misonou/codeless/wiki/List-item-metadata)
    - [Creating and updating models](https://github.com/misonou/codeless/wiki/Creating-and-updating-models)
 
 1. **Advanced model class usage**
    - [Inheritance and interfacing](https://github.com/misonou/codeless/wiki/Inheritance-and-interfacing)
    - [Handling events](https://github.com/misonou/codeless/wiki/Handling-events)
-   - [Customization on provision](https://github.com/misonou/codeless/wiki/Customization-on-provision)
+   - [Modifying list view](https://github.com/misonou/codeless/wiki/Modifying-list-view)
+   - [Runtime definition customization](https://github.com/misonou/codeless/wiki/Runtime-definition-customization)
    - [Writing custom manager classes](https://github.com/misonou/codeless/wiki/Writing-custom-manager-classes)
 
 1. **Other features**

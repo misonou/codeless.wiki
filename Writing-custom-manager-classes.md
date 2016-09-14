@@ -25,13 +25,13 @@ By default the manager type for model class `T` is `SPModelManager<T>`.
 To change that to your defined manager class, annotate your model class by `SPModelManagerDefaultTypeAttribute`:
 
 ```C#
-[SPModelManagerDefaultType(typeof(MyModelManager))]
-public class MyModel : SPModel {
+[SPModelManagerDefaultType(typeof(MyItemManager))]
+public class MyItem : SPModel {
 }
 
-public class MyModelManager : SPModelManagerBase<MyModel> {
+public class MyItemManager : SPModelManagerBase<MyItem> {
 }
 
-ISPModelManager manager = SPModel.CreateManager(typeof(MyModel), SPContext.Current.Web);
-Assert.IsInstanceOfType(manager, typeof(MyModelManager)); // OK 
+ISPModelManager manager = SPModel.CreateManager(typeof(MyItem), SPContext.Current.Web);
+Assert.IsInstanceOfType(manager, typeof(MyItemManager)); // OK 
 ```

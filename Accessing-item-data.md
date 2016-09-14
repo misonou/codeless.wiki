@@ -25,7 +25,7 @@ especially when querying through standard SSOM and search APIs.
 
 The library solves this by introducing different adapter classes for each type of data sources:
 
-Source | SharePoint API Return Type | Data Access Adapter Type 
+Source | SharePoint SSOM Type | Data Adapter Type 
 ---|---|----
 List query | SPListItem | SPListItemAdapter 
 Cross list query | DataRow | DataRowAdapter 
@@ -45,11 +45,6 @@ ISPListItemAdapter dataRowAdapter = new DataRowAdapter(site, table.Rows[0]);
 int value3 = dataRowAdapter.GetInteger("IntField");
 DateTime? value4 = dataRowAdapter.GetDateTime("DateField");
 ```
-
-## Field type changes
-
-By using adapter classes, deployed fields can easily be modified to another field type.
-For most built-in field types, the adapter classes can handle field type changes between text fields and number or lookup fields.
 
 ## Value collections
 
