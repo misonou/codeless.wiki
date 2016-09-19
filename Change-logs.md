@@ -5,11 +5,12 @@
 - Separate Codeless as a separate NuGet module
 - Build for SharePoint 2010 (Version 14)
 
-### Development version (as of 2016/09/19)
+### Development builds
 
-- Add `SPItemVersion.IsMajorVersion`, `SPItemVersion.IsMinorVersion`
-- Add `PrincipalInfo.EncodedClaim`, `PrincipalInfo.ProviderType`
-- Obsolete `PrincipalInfo.ObjectType`, `PrincipalInfo.ProviderUserKey`
+- Dev Branch (as of 2016/09/19)
+  - Add `SPItemVersion.IsMajorVersion`, `SPItemVersion.IsMinorVersion`
+  - Add `PrincipalInfo.EncodedClaim`, `PrincipalInfo.ProviderType`
+  - Obsolete `PrincipalInfo.ObjectType`, `PrincipalInfo.ProviderUserKey`
 
 ## Past versions
 
