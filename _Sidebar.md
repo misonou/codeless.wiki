@@ -25,5 +25,6 @@
 1. **Other features**
    - [Storing configuration](https://github.com/misonou/codeless/wiki/Storing-configuration)
    - [Get notified by changes](https://github.com/misonou/codeless/wiki/Get-notified-by-changes)
+   - [Users and security](https://github.com/misonou/codeless/wiki/Users-and-security)
    - [Search integration](https://github.com/misonou/codeless/wiki/Search-integration)
    - [Extension methods](https://github.com/misonou/codeless/wiki/Extension-methods)
