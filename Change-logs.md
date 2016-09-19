@@ -13,6 +13,6 @@
 
 ## Past versions
 
-### Build 369 (Version 15)
+### Build 369 (Version 15) - 2016/07/27
 
 First public release
