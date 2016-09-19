@@ -1,3 +1,18 @@
-## Build 371 (Version 14/15) - 2016/09/07
+## Latest version
 
-Separate Codeless as a separate NuGet module.
+### Build 371 (Version 14/15) - 2016/09/07
+
+- Separate Codeless as a separate NuGet module
+- Build for SharePoint 2010 (Version 14)
+
+### Development version (as of 2016/09/19)
+
+- Add `SPItemVersion.IsMajorVersion`, `SPItemVersion.IsMinorVersion`
+- Add `PrincipalInfo.EncodedClaim`, `PrincipalInfo.ProviderType`
+- Obsolete `PrincipalInfo.ObjectType`, `PrincipalInfo.ProviderUserKey`
+
+## Past versions
+
+### Build 369 (Version 15)
+
+First public release
