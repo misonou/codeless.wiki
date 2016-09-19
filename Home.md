@@ -1,5 +1,7 @@
 For extensive explanation for each class and method, refer to the XML documentation generated.
 
+See [Change logs](https://github.com/misonou/codeless/wiki/Change-logs) for information on past versions.
+
 ## Topics
 
 1. **[Getting started](https://github.com/misonou/codeless/wiki/Getting-Started)**
@@ -31,5 +33,3 @@ For extensive explanation for each class and method, refer to the XML documentat
    - [Get notified by changes](https://github.com/misonou/codeless/wiki/Get-notified-by-changes)
    - [Search integration](https://github.com/misonou/codeless/wiki/Search-integration)
    - [Extension methods](https://github.com/misonou/codeless/wiki/Extension-methods)
-
-See [Change logs](https://github.com/misonou/codeless/wiki/Change-logs) for information on past versions.
