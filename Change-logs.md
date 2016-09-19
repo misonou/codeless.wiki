@@ -1,4 +1,4 @@
-## Latest version
+## Latest versions
 
 ### Build 371 (Version 14/15) - 2016/09/07
 
