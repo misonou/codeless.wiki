@@ -28,3 +28,5 @@
    - [Users and security](https://github.com/misonou/codeless/wiki/Users-and-security)
    - [Search integration](https://github.com/misonou/codeless/wiki/Search-integration)
    - [Extension methods](https://github.com/misonou/codeless/wiki/Extension-methods)
+
+1. **[PowerShell cmdlets](https://github.com/misonou/codeless/wiki/PowerShell-cmdlets)**
