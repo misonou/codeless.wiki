@@ -19,14 +19,16 @@ More friendly APIs are provided for assigning or removing permissions.
 It can be used on any objects inherited from the `SPSecurableObject` class.
 
 ```C#
+var contributorRole = web.RoleDefinitions.GetByType(SPRoleType.Contributor);
+
 // add contributor role for editor to the list
-list.GrantPermission(editorUser, web.RoleDefinitions.GetByType(SPRoleType.Contributor));
+list.GrantPermission(editorUser, contributorRole);
 
 // add contributor role and remove other roles for editor to the list
-list.GrantPermission(editorUser, web.RoleDefinitions.GetByType(SPRoleType.Contributor), true);
+list.GrantPermission(editorUser, contributorRole, true);
 
 // remove contributor role for old user from the list
-list.RemovePermission(oldUser, web.RoleDefinitions.GetByType(SPRoleType.Contributor));
+list.RemovePermission(oldUser, contributorRole);
 
 // sync permissions to another list
 list.CopyPermissions(otherList);
