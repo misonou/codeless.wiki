@@ -6,15 +6,28 @@ to retrieve real users under domain groups. Now it can be done by the `Principal
 ```C#
 SPUser domainGroup = web.SiteUsers["c:0+.w|s-1-5-21-1..."];
 foreach (PrincipalInfo user in PrincipalInfo.Resolve(domainGroup)) {
-    Console.WriteLine(user.EncodedClaim); // claim-based login name e.g. "i:0#.w|domain\user01"
-    Console.WriteLine(user.Email)         // email address on active directory if any
+    // claim-based login name e.g. "i:0#.w|domain\user01"
+    Console.WriteLine(user.EncodedClaim);
+    // email address on active directory if any
+    Console.WriteLine(user.Email);
 }
 ```
 
 ## Assigning permissions
 
-TBD
+More friendly APIs are provided for assigning or removing permissions.
+It can be used on any objects inherited from the `SPSecurableObject` class.
 
-## Creating roles
+```C#
+// add contributor role for editor to the list
+list.GrantPermission(editorUser, web.RoleDefinitions.GetByType(SPRoleType.Contributor));
 
-TBD
+// add contributor role and remove other roles for editor to the list
+list.GrantPermission(editorUser, web.RoleDefinitions.GetByType(SPRoleType.Contributor), true);
+
+// remove contributor role for old user from the list
+list.GrantPermission(oldUser, web.RoleDefinitions.GetByType(SPRoleType.Contributor), true);
+
+// sync permissions to another list
+list.CopyPermissions(otherList);
+```
