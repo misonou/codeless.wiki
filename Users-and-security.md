@@ -26,7 +26,7 @@ list.GrantPermission(editorUser, web.RoleDefinitions.GetByType(SPRoleType.Contri
 list.GrantPermission(editorUser, web.RoleDefinitions.GetByType(SPRoleType.Contributor), true);
 
 // remove contributor role for old user from the list
-list.GrantPermission(oldUser, web.RoleDefinitions.GetByType(SPRoleType.Contributor), true);
+list.RemovePermission(oldUser, web.RoleDefinitions.GetByType(SPRoleType.Contributor));
 
 // sync permissions to another list
 list.CopyPermissions(otherList);
