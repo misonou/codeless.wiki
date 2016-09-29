@@ -6,9 +6,12 @@
 
 ### Development builds
 
-- Dev Branch (as of 2016/09/19)
+- Dev Branch (as of 2016/09/29)
   - Add `SPItemVersion.IsMajorVersion`, `SPItemVersion.IsMinorVersion`
   - Add `PrincipalInfo.EncodedClaim`, `PrincipalInfo.ProviderType`
+  - Add `SPModelManager.Recycle`
+  - New overloads of `SPModelManager.Create`
+  - Initial min and max value for integer and number column when provisioning
   - Obsolete `PrincipalInfo.ObjectType`, `PrincipalInfo.ProviderUserKey`
 
 ## Past versions
