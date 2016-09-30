@@ -2,7 +2,7 @@
 
 ### Build 372 (Version 14/15) - 2016/09/22
 
-- Fix issue on implementing abstract model class with protected get/setter
+- Fix issue on implementing abstract model class with protected get/setter [[6791df40](https://github.com/misonou/codeless/commit/6791df40aaa0c3fd576c929fa6ba56db9bf0e51b)]
 
 ### Development builds
 
@@ -13,6 +13,8 @@
   - New overloads of `SPModelManager.Create`
   - Initial min and max value for integer and number column when provisioning
   - Obsolete `PrincipalInfo.ObjectType`, `PrincipalInfo.ProviderUserKey`
+  - Fix list field always appear in default content type [[d2669430](https://github.com/misonou/codeless/commit/d2669430a04cb73610bd091660d9c2eeed9489f4)]
+  - Fix issue resolving dynamically constructed model types [[7e131416](https://github.com/misonou/codeless/commit/7e131416a1baea241c7f0ab2cc36ef2663a7007f)]
 
 ## Past versions
 
