@@ -7,10 +7,6 @@
 - Fix potential access denied in `VariationContext` [[02b6d933](https://github.com/misonou/codeless/commit/02b6d933a926aef1999e2356ea0eab313ecd105b#diff-88f02da4c1fdaa774f5716714b287b62)]
 - Fix date-only problem on dynamically constructed model types [[02b6d933](https://github.com/misonou/codeless/commit/02b6d933a926aef1999e2356ea0eab313ecd105b#diff-fe3d7c6cb3a0ef3571149252d01ca407)]
 
-### Build 372 (Version 14/15) - 2016/09/22
-
-- Fix issue on implementing abstract model class with protected get/setter [[6791df40](https://github.com/misonou/codeless/commit/6791df40aaa0c3fd576c929fa6ba56db9bf0e51b)]
-
 ### Development builds
 
 - Dev Branch (as of 2016/09/29)
@@ -22,6 +18,10 @@
   - Obsolete `PrincipalInfo.ObjectType`, `PrincipalInfo.ProviderUserKey`
 
 ## Past versions
+
+### Build 372 (Version 14/15) - 2016/09/22
+
+- Fix issue on implementing abstract model class with protected get/setter [[6791df40](https://github.com/misonou/codeless/commit/6791df40aaa0c3fd576c929fa6ba56db9bf0e51b)]
 
 ### Build 371 (Version 14/15) - 2016/09/07
 
