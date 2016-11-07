@@ -2,14 +2,14 @@
 
 ### Build 373 (Version 14/15) - 2016/11/07
 
-- Fix list field always appear in default content type [[d2669430](misonou/codeless/commit/d2669430a04cb73610bd091660d9c2eeed9489f4)]
-- Fix issue resolving dynamically constructed model types [[7e131416](misonou/codeless/commit/7e131416a1baea241c7f0ab2cc36ef2663a7007f)]
-- Fix potential access denied in `VariationContext` [[02b6d933](misonou/codeless/commit/02b6d933a926aef1999e2356ea0eab313ecd105b)]
-- Fix date-only problem on dynamically constructed model types [[02b6d933](misonou/codeless/commit/02b6d933a926aef1999e2356ea0eab313ecd105b)]
+- Fix list field always appear in default content type [[d2669430](https://github.com/misonou/codeless/commit/d2669430a04cb73610bd091660d9c2eeed9489f4)]
+- Fix issue resolving dynamically constructed model types [[7e131416](https://github.com/misonou/codeless/commit/7e131416a1baea241c7f0ab2cc36ef2663a7007f)]
+- Fix potential access denied in `VariationContext` [[02b6d933](https://github.com/misonou/codeless/commit/02b6d933a926aef1999e2356ea0eab313ecd105b)]
+- Fix date-only problem on dynamically constructed model types [[02b6d933](https://github.com/misonou/codeless/commit/02b6d933a926aef1999e2356ea0eab313ecd105b)]
 
 ### Build 372 (Version 14/15) - 2016/09/22
 
-- Fix issue on implementing abstract model class with protected get/setter [[6791df40](misonou/codeless/commit/6791df40aaa0c3fd576c929fa6ba56db9bf0e51b)]
+- Fix issue on implementing abstract model class with protected get/setter [[6791df40](https://github.com/misonou/codeless/commit/6791df40aaa0c3fd576c929fa6ba56db9bf0e51b)]
 
 ### Development builds
 
