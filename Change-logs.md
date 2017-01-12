@@ -1,5 +1,25 @@
 ## Latest versions
 
+### Build 374 (Version 14/15) - 2017/01/12
+
+- Add `SPItemVersion.IsMajorVersion`, `SPItemVersion.IsMinorVersion`
+- Add `PrincipalInfo.EncodedClaim`, `PrincipalInfo.ProviderType`
+- Add `SPModelManager.Recycle`
+- New overloads of `SPModelManager.Create`
+- Initial min and max value for integer and number column when provisioning
+- Obsolete `PrincipalInfo.ObjectType`, `PrincipalInfo.ProviderUserKey`
+- Fix `SPFieldAttribute.FormVisibility`
+- Fix provisioning interface dependent field
+- Fix PublishingWebHelper issue on non-ASPX file
+- Fix possible exceptions when registering assembly in `SPModelDescriptor`
+
+### Development builds
+
+- Dev Branch (as of 2017/01/12)
+  - (No changes from latest stable version)
+
+## Past versions
+
 ### Build 373 (Version 14/15) - 2016/11/07
 
 - Fix list field always appear in default content type [[d2669430](https://github.com/misonou/codeless/commit/d2669430a04cb73610bd091660d9c2eeed9489f4)]
@@ -7,17 +27,6 @@
 - Fix potential access denied in `VariationContext` [[02b6d933](https://github.com/misonou/codeless/commit/02b6d933a926aef1999e2356ea0eab313ecd105b#diff-88f02da4c1fdaa774f5716714b287b62)]
 - Fix date-only problem on dynamically constructed model types [[02b6d933](https://github.com/misonou/codeless/commit/02b6d933a926aef1999e2356ea0eab313ecd105b#diff-fe3d7c6cb3a0ef3571149252d01ca407)]
 
-### Development builds
-
-- Dev Branch (as of 2016/09/29)
-  - Add `SPItemVersion.IsMajorVersion`, `SPItemVersion.IsMinorVersion`
-  - Add `PrincipalInfo.EncodedClaim`, `PrincipalInfo.ProviderType`
-  - Add `SPModelManager.Recycle`
-  - New overloads of `SPModelManager.Create`
-  - Initial min and max value for integer and number column when provisioning
-  - Obsolete `PrincipalInfo.ObjectType`, `PrincipalInfo.ProviderUserKey`
-
-## Past versions
 
 ### Build 372 (Version 14/15) - 2016/09/22
 
