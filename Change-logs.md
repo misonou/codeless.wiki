@@ -1,5 +1,20 @@
 ## Latest versions
 
+### Build 375 (Version 14/15) - 2017/02/14
+
+- Fix potential deadlock when provisioning models
+- Fix folders not retrieved using model manager
+- Fix exception when provisioning list views with duplicated include or exclude fields
+- Fix incorrect column orders of provisioned list views
+- Fix limited access permission incorrectly removed in `RemovePermission` and `CopyPermissions`
+
+### Development builds
+
+- Dev Branch (as of 2017/01/12)
+  - (No changes from Build 374)
+
+## Past versions
+
 ### Build 374 (Version 14/15) - 2017/01/12
 
 - Add `SPItemVersion.IsMajorVersion`, `SPItemVersion.IsMinorVersion`
@@ -12,13 +27,6 @@
 - Fix provisioning interface dependent field
 - Fix PublishingWebHelper issue on non-ASPX file
 - Fix possible exceptions when registering assembly in `SPModelDescriptor`
-
-### Development builds
-
-- Dev Branch (as of 2017/01/12)
-  - (No changes from latest stable version)
-
-## Past versions
 
 ### Build 373 (Version 14/15) - 2016/11/07
 
