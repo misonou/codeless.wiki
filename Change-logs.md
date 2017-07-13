@@ -1,5 +1,30 @@
 ## Latest versions
 
+### Build 377 (Version 14/15) - 2017/06/09
+
+- Add different commit mode for models
+- Add `SPExtension.GetListSafe` that handles `COMException`
+- Better handling on provisioning fields that allow multiple values
+
+### Development builds
+
+- Dev Branch (as of 2017/07/13)
+  - Add `SPContentTypeAttribute.HiddenInList`
+  - Add `SPModelExtension.GetVersions`
+  - Add `SPExtension.WithUser`, `SPExtension.StartWorkflow`, `SPExtension.GetSiteMemberByID` and `SPExtension.GetMembersWithPermissions`
+  - LINQ support Guid property on Text field
+  - Handles forced check-out on documents using models
+  - Supports multiple provision event receivers on derived model types of interfaces
+  - Fix unintended hiding of list fields when provisioning content types
+
+## Past versions
+
+### Build 376 (Version 14/15) - 2017/03/08
+
+- Fix incorrect content type inheritance of models
+- Fix taxonomy field value cannot be updated through adapters and models
+- Fix publishing image field provisioned through models not showing images in list view
+
 ### Build 375 (Version 14/15) - 2017/02/14
 
 - Fix potential deadlock when provisioning models
@@ -7,13 +32,6 @@
 - Fix exception when provisioning list views with duplicated include or exclude fields
 - Fix incorrect column orders of provisioned list views
 - Fix limited access permission incorrectly removed in `RemovePermission` and `CopyPermissions`
-
-### Development builds
-
-- Dev Branch (as of 2017/01/12)
-  - (No changes from Build 374)
-
-## Past versions
 
 ### Build 374 (Version 14/15) - 2017/01/12
 
