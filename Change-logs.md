@@ -1,23 +1,33 @@
 ## Latest versions
 
+### Build 379 (Version 14/15) - 2017/08/15
+
+- Add `SPModelExtension.GetVersions` [[847c0e7](https://github.com/misonou/codeless/commit/847c0e73f117f5535e9e9afd402724c982731f90)]
+- Add `SPExtension.WithUser`, `SPExtension.StartWorkflow`, `SPExtension.GetSiteMemberByID` and `SPExtension.GetMembersWithPermissions` [[e39ab5c](https://github.com/misonou/codeless/commit/e39ab5c9f707cc871472baed0c0bb1bdddf4d801)]
+- LINQ support Guid property on Text field
+- Handles forced check-out on documents using models
+- Supports multiple provision event receivers on derived model types of interfaces
+- Suppress provision exception from `SiteConfig.Load` [[350df26](https://github.com/misonou/codeless/commit/350df26befb3f7dc515e617c6c7afbc46bd7c0cd)]
+- Use the email from SPUser if email info from AD is empty [[2455141](https://github.com/misonou/codeless/commit/24551414ec0f6d76dd6efdb4000ea75292055a95)]
+- Fix incorrect field types of built-in fields [[3bb5082](https://github.com/misonou/codeless/commit/3bb50826347ded50c87db145ec8cfdd8a26d5086)]
+- Fix unintended hiding of list fields when provisioning content types [[beae73f](https://github.com/misonou/codeless/commit/beae73f27a19db76cbcfc2546521ff15a7360232)/[a5c2b86](https://github.com/misonou/codeless/commit/a5c2b863bed67f0d6e04cdd716f0d3504feee8f8)]
+- Fix SPExtension.IsSystemField issue on DateTime field [[3c2713a](https://github.com/misonou/codeless/commit/3c2713a1aeb69217c88d570b8eb62d7c023f6eaa)]
+- Fix provisioning of content type hidden in list
+- Fix incorrect WebConfigModification configuration that causes exception in creating IIS web application [[e50d28b](https://github.com/misonou/codeless/commit/e50d28b82aa4bdc850db5ea0391c0972227034cb)]
+- Fix deadlock in using `SiteConfig` during model provision [[ae14534](https://github.com/misonou/codeless/commit/ae1453455ff7ac904e991ccdf0f006a1925c35f0)]
+
+### Development builds
+
+- Dev Branch (as of 2017/08/15)
+  - Add `SPContentTypeAttribute.HiddenInList` (Pending)
+
+## Past versions
+
 ### Build 377 (Version 14/15) - 2017/06/09
 
 - Add different commit mode for models
 - Add `SPExtension.GetListSafe` that handles `COMException`
 - Better handling on provisioning fields that allow multiple values
-
-### Development builds
-
-- Dev Branch (as of 2017/07/13)
-  - Add `SPContentTypeAttribute.HiddenInList`
-  - Add `SPModelExtension.GetVersions`
-  - Add `SPExtension.WithUser`, `SPExtension.StartWorkflow`, `SPExtension.GetSiteMemberByID` and `SPExtension.GetMembersWithPermissions`
-  - LINQ support Guid property on Text field
-  - Handles forced check-out on documents using models
-  - Supports multiple provision event receivers on derived model types of interfaces
-  - Fix unintended hiding of list fields when provisioning content types
-
-## Past versions
 
 ### Build 376 (Version 14/15) - 2017/03/08
 
