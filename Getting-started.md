@@ -10,9 +10,9 @@ Or download from [NuGet Gallery](https://nuget.org/packages/Codeless.SharePoint)
 
 SharePoint Version | Latest Package Version
 ---|---
-SharePoint 2016 | v15.0.375
-SharePoint 2013 | v15.0.375
-SharePoint 2010 | v14.0.375
+SharePoint 2016 | v15.0.379
+SharePoint 2013 | v15.0.379
+SharePoint 2010 | v14.0.379
 
 ### Install on SharePoint farm
 
