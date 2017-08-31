@@ -18,7 +18,18 @@
 
 ### Development builds
 
-- Dev Branch (as of 2017/08/15)
+- Dev Branch (as of 2017/08/31)
+  - Add `CamlExpressionVisitor` (and obsolete `CamlVisitor`)
+  - Add `SPExtension.GetActiveWorkflow`
+  - Add `ISPModelMetaData.Filename`, `ISPModelMetaData.ServerRelativeUrl` (and obsolete `FileRef` and `FileLeafRef`)
+  - New overloads of `SPModelManager` constructor
+  - New overloads of `SPModel.TryCreate`
+  - New overloads of `SPExtension.GetCheckOutScope`
+  - Fix adapter unable to get list item's permissions
+  - Fix query throttling issue by indexing content type ID column
+  - Fix incorrect report of content type inconsistency during provisioning
+  - Fix incorrect logic in `SPFileCheckOutScope`
+  - Fix `SPField` bug found in `SPObjectCache`
   - Add `SPContentTypeAttribute.HiddenInList` (Pending)
 
 ## Past versions
