@@ -4,32 +4,32 @@
 
 - Add `SPModelExtension.GetVersions` [[847c0e7](https://github.com/misonou/codeless/commit/847c0e73f117f5535e9e9afd402724c982731f90)]
 - Add `SPExtension.WithUser`, `SPExtension.StartWorkflow`, `SPExtension.GetSiteMemberByID` and `SPExtension.GetMembersWithPermissions` [[e39ab5c](https://github.com/misonou/codeless/commit/e39ab5c9f707cc871472baed0c0bb1bdddf4d801)]
-- LINQ support Guid property on Text field
-- Handles forced check-out on documents using models
-- Supports multiple provision event receivers on derived model types of interfaces
+- LINQ support Guid property on Text field [[c28502e](https://github.com/misonou/codeless/commit/c28502e448ac380b60531d54c5fd7c1282bd964f)]
+- Handles forced check-out on documents using models [[23990f6](https://github.com/misonou/codeless/commit/23990f6ac8ce9f47e27f7f7d0357d52e775a2b2e)]
+- Supports multiple provision event receivers on derived model types of interfaces [[3d705c1](https://github.com/misonou/codeless/commit/3d705c13bbaf37432ca5bfbd3495f8f393720696)]
 - Suppress provision exception from `SiteConfig.Load` [[350df26](https://github.com/misonou/codeless/commit/350df26befb3f7dc515e617c6c7afbc46bd7c0cd)]
 - Use the email from SPUser if email info from AD is empty [[2455141](https://github.com/misonou/codeless/commit/24551414ec0f6d76dd6efdb4000ea75292055a95)]
 - Fix incorrect field types of built-in fields [[3bb5082](https://github.com/misonou/codeless/commit/3bb50826347ded50c87db145ec8cfdd8a26d5086)]
 - Fix unintended hiding of list fields when provisioning content types [[beae73f](https://github.com/misonou/codeless/commit/beae73f27a19db76cbcfc2546521ff15a7360232)/[a5c2b86](https://github.com/misonou/codeless/commit/a5c2b863bed67f0d6e04cdd716f0d3504feee8f8)]
 - Fix SPExtension.IsSystemField issue on DateTime field [[3c2713a](https://github.com/misonou/codeless/commit/3c2713a1aeb69217c88d570b8eb62d7c023f6eaa)]
-- Fix provisioning of content type hidden in list
+- Fix provisioning of content type hidden in list [[a5c2b86](https://github.com/misonou/codeless/commit/a5c2b863bed67f0d6e04cdd716f0d3504feee8f8)]
 - Fix incorrect WebConfigModification configuration that causes exception in creating IIS web application [[e50d28b](https://github.com/misonou/codeless/commit/e50d28b82aa4bdc850db5ea0391c0972227034cb)]
 - Fix deadlock in using `SiteConfig` during model provision [[ae14534](https://github.com/misonou/codeless/commit/ae1453455ff7ac904e991ccdf0f006a1925c35f0)]
 
 ### Development builds
 
 - Dev Branch (as of 2017/08/31)
-  - Add `CamlExpressionVisitor` (and obsolete `CamlVisitor`)
-  - Add `SPExtension.GetActiveWorkflow`
-  - Add `ISPModelMetaData.Filename`, `ISPModelMetaData.ServerRelativeUrl` (and obsolete `FileRef` and `FileLeafRef`)
-  - New overloads of `SPModelManager` constructor
-  - New overloads of `SPModel.TryCreate`
-  - New overloads of `SPExtension.GetCheckOutScope`
-  - Fix adapter unable to get list item's permissions
-  - Fix query throttling issue by indexing content type ID column
-  - Fix incorrect report of content type inconsistency during provisioning
-  - Fix incorrect logic in `SPFileCheckOutScope`
-  - Fix `SPField` bug found in `SPObjectCache`
+  - Add `CamlExpressionVisitor` (and obsolete `CamlVisitor`) [[1b1f54b](https://github.com/misonou/codeless/commit/1b1f54b84f1825897f194d5ffbf85df6e1ec568d)]
+  - Add `SPExtension.GetActiveWorkflow` [[dc0a141](https://github.com/misonou/codeless/commit/dc0a141b4fa673141623caab27e4341013d88f2e)]
+  - Add `ISPModelMetaData.Filename`, `ISPModelMetaData.ServerRelativeUrl` (and obsolete `FileRef` and `FileLeafRef`) [[a12b94c](https://github.com/misonou/codeless/commit/a12b94cfa3076234d117482bbeade83816f2c36e)]
+  - New overloads of `SPModelManager` constructor [[cf127ad](https://github.com/misonou/codeless/commit/cf127ad21a9df62f8fb7379fd8b10c051d118bd2)]
+  - New overloads of `SPModel.TryCreate` [[c8c083c](https://github.com/misonou/codeless/commit/c8c083c00e0ae42a39a8b820632ea72fad0a3c26)]
+  - New overloads of `SPExtension.GetCheckOutScope` [[d80fb65](https://github.com/misonou/codeless/commit/d80fb65ea8d48491e979477aec5149874683d80f)]
+  - Fix adapter unable to get list item's permissions [[eec6525](https://github.com/misonou/codeless/commit/eec6525a4c94e6b9744e3b74a04f5eb3dfc235b3)]
+  - Fix query throttling issue by indexing content type ID column [[e03e46e](https://github.com/misonou/codeless/commit/e03e46e1a7cc8c697ce745f9178a1a1404826e34)]
+  - Fix incorrect report of content type inconsistency during provisioning [[cef85d3](https://github.com/misonou/codeless/commit/cef85d30298de3ba538d24b6331542c1dbb27fa0)]
+  - Fix incorrect logic in `SPFileCheckOutScope` [[d80fb65](https://github.com/misonou/codeless/commit/d80fb65ea8d48491e979477aec5149874683d80f)]
+  - Fix `SPField` bug found in `SPObjectCache` [[16e2801](https://github.com/misonou/codeless/commit/16e2801e05d3ed9f8e91b4ace3cabcd327de355f)]
   - Add `SPContentTypeAttribute.HiddenInList` (Pending)
 
 ## Past versions
