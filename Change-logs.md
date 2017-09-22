@@ -30,6 +30,8 @@
   - Fix incorrect report of content type inconsistency during provisioning [[cef85d3](https://github.com/misonou/codeless/commit/cef85d30298de3ba538d24b6331542c1dbb27fa0)]
   - Fix incorrect logic in `SPFileCheckOutScope` [[d80fb65](https://github.com/misonou/codeless/commit/d80fb65ea8d48491e979477aec5149874683d80f)]
   - Fix `SPField` bug found in `SPObjectCache` [[16e2801](https://github.com/misonou/codeless/commit/16e2801e05d3ed9f8e91b4ace3cabcd327de355f)]
+  - Fix `CamlExpression` joining order
+  - Fix lookup field target got overwritten when provisioning interface dependent fields to list
   - Add `SPContentTypeAttribute.HiddenInList` (Pending)
 
 ## Past versions
