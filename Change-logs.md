@@ -19,11 +19,20 @@
 ### Development builds
 
 - Dev Branch (as of 2017/10/30)
+  - Add `SPListAttribute.Hidden`
+  - Add `CamlOrderByFieldRefExpression.Order`
+  - Add `ISPModelManager.Recycle`
+  - Add `SPModelManager.ExecuteFileOperation`
+  - Add overloads of `SPExtension.EnsureApproved` and `SPExtension.GetCheckOutScope`
+  - Add support of `Collapse` attribute in CAML `<GroupBy>` expression
+  - Add support of `<In>` predicate to CAML-to-KQL translation
   - Improve `SPModelUsage.EnsureList` to use cache [[c66a9ee](https://github.com/misonou/codeless/commit/c66a9eefb98492ec3613c45d0c3079f1dfb0ce3a)]
+  - Improve model performance by reducing requests to fetch list items
+  - Improve model queries with skip count
   - Fix site config cached without adding cache policy [[c1bf42c](https://github.com/misonou/codeless/commit/c1bf42c1d57ac9809770b8962e13fd7877081c77)]
   - Fix `PublishingWeb` unable to open web (`FileNotFoundException`) issue due to loading of different `PublishingWeb` in the same HTTP request [[d9ea20c](https://github.com/misonou/codeless/commit/d9ea20c404f2937e4f6e1f26e7659bc9f6b0c512)]
   - Fix model provision issue with class inherit from base class in different assemblies [[9a2e634](https://github.com/misonou/codeless/commit/9a2e63436d39c8585355d14280f47b7697782478)]
-  - Add `SPContentTypeAttribute.HiddenInList` (Pending)
+  - Fix cmdlet `Get-SPModel` returning results of incorrect content type
 
 ## Past versions
 
