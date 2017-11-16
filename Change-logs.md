@@ -33,6 +33,7 @@
   - Fix `PublishingWeb` unable to open web (`FileNotFoundException`) issue due to loading of different `PublishingWeb` in the same HTTP request [[d9ea20c](https://github.com/misonou/codeless/commit/d9ea20c404f2937e4f6e1f26e7659bc9f6b0c512)]
   - Fix model provision issue with class inherit from base class in different assemblies [[9a2e634](https://github.com/misonou/codeless/commit/9a2e63436d39c8585355d14280f47b7697782478)]
   - Fix cmdlet `Get-SPModel` returning results of incorrect content type [[cb0ab53](https://github.com/misonou/codeless/commit/cb0ab5350626e9199846aeaac9ae3e32ecf788da)]
+  - Fix possible issue when using assembly redirect [[40f9dbf](https://github.com/misonou/codeless/commit/40f9dbff34d059276256d197a3e907aa0a29b9d6)]
 
 ## Past versions
 
