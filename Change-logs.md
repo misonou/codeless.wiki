@@ -19,20 +19,20 @@
 ### Development builds
 
 - Dev Branch (as of 2017/10/30)
-  - Add `SPListAttribute.Hidden`
-  - Add `CamlOrderByFieldRefExpression.Order`
-  - Add `ISPModelManager.Recycle`
-  - Add `SPModelManager.ExecuteFileOperation`
-  - Add overloads of `SPExtension.EnsureApproved` and `SPExtension.GetCheckOutScope`
-  - Add support of `Collapse` attribute in CAML `<GroupBy>` expression
-  - Add support of `<In>` predicate to CAML-to-KQL translation
+  - Add `SPListAttribute.Hidden` [[97618bb](https://github.com/misonou/codeless/commit/97618bb36a1c29ad1225f9e59e55c1980b0121cb)]
+  - Add `CamlOrderByFieldRefExpression.Order` [[657676b](https://github.com/misonou/codeless/commit/657676b2ccff2448dddf8c65a216526c2cfac4c9)]
+  - Add `ISPModelManager.Recycle` [[b3e8c8e](https://github.com/misonou/codeless/commit/b3e8c8e77e27c4164a1a98955b7587f9af89a9d1)]
+  - Add `SPModelManager.ExecuteFileOperation` [[d950721](https://github.com/misonou/codeless/commit/d950721fa4d684883f012cbd65f03ad56d969741)]
+  - Add overloads of `SPExtension.EnsureApproved` and `SPExtension.GetCheckOutScope` [[b7a34cd](https://github.com/misonou/codeless/commit/b7a34cd7f13a6b88d53ee97456b5e5ea54611528)]
+  - Add support of `Collapse` attribute in CAML `<GroupBy>` expression [[e5d2398](https://github.com/misonou/codeless/commit/e5d23985a1e10b101b4a0f804d7fe6668b772731)]
+  - Add support of `<In>` predicate to CAML-to-KQL translation [[664fca6](https://github.com/misonou/codeless/commit/664fca6c08cb3d4dc4e757b7934725bd1c68d64b)]
   - Improve `SPModelUsage.EnsureList` to use cache [[c66a9ee](https://github.com/misonou/codeless/commit/c66a9eefb98492ec3613c45d0c3079f1dfb0ce3a)]
-  - Improve model performance by reducing requests to fetch list items
-  - Improve model queries with skip count
+  - Improve model performance by reducing requests to fetch list items [[2dae0ff](https://github.com/misonou/codeless/commit/2dae0ff101bcfe6fd9c4e91b23d41760e4e77180)]
+  - Improve model list query skipping first N rows [[05f4f1c](https://github.com/misonou/codeless/commit/05f4f1c15ad25f7717d5e42b3cf6be805773b669)]
   - Fix site config cached without adding cache policy [[c1bf42c](https://github.com/misonou/codeless/commit/c1bf42c1d57ac9809770b8962e13fd7877081c77)]
   - Fix `PublishingWeb` unable to open web (`FileNotFoundException`) issue due to loading of different `PublishingWeb` in the same HTTP request [[d9ea20c](https://github.com/misonou/codeless/commit/d9ea20c404f2937e4f6e1f26e7659bc9f6b0c512)]
   - Fix model provision issue with class inherit from base class in different assemblies [[9a2e634](https://github.com/misonou/codeless/commit/9a2e63436d39c8585355d14280f47b7697782478)]
-  - Fix cmdlet `Get-SPModel` returning results of incorrect content type
+  - Fix cmdlet `Get-SPModel` returning results of incorrect content type [[cb0ab53](https://github.com/misonou/codeless/commit/cb0ab5350626e9199846aeaac9ae3e32ecf788da)]
 
 ## Past versions
 
