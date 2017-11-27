@@ -1,5 +1,36 @@
 ## Latest versions
 
+### Build 381 (Version 14/15) - 2017/11/27
+
+- Add `SPListAttribute.Hidden` [[97618bb](https://github.com/misonou/codeless/commit/97618bb36a1c29ad1225f9e59e55c1980b0121cb)]
+- Add `CamlOrderByFieldRefExpression.Order` [[657676b](https://github.com/misonou/codeless/commit/657676b2ccff2448dddf8c65a216526c2cfac4c9)]
+- Add `ISPModelManager.Recycle` [[b3e8c8e](https://github.com/misonou/codeless/commit/b3e8c8e77e27c4164a1a98955b7587f9af89a9d1)]
+- Add `SPModelManager.ExecuteFileOperation` [[d950721](https://github.com/misonou/codeless/commit/d950721fa4d684883f012cbd65f03ad56d969741)]
+- Add overloads of `SPExtension.EnsureApproved` and `SPExtension.GetCheckOutScope` [[b7a34cd](https://github.com/misonou/codeless/commit/b7a34cd7f13a6b88d53ee97456b5e5ea54611528)]
+- Add overloads of `Caml.ViewFields` and `Caml.GroupBy` [[7ccd680](https://github.com/misonou/codeless/commit/7ccd680f837f4e0dd590287d09b15569317bcbd3)]
+- Add support of `Collapse` attribute in CAML `<GroupBy>` expression [[e5d2398](https://github.com/misonou/codeless/commit/e5d23985a1e10b101b4a0f804d7fe6668b772731)/[1c2fc9f](https://github.com/misonou/codeless/commit/1c2fc9ff8967dcd9ecb74a2606fc0e2bd2c75ba3)]
+- Add support of `<In>` predicate to CAML-to-KQL translation [[664fca6](https://github.com/misonou/codeless/commit/664fca6c08cb3d4dc4e757b7934725bd1c68d64b)]
+- CAML `<Eq>` and `<Neq>` expression now accepts `null` for binding values [[cde5e42](https://github.com/misonou/codeless/commit/cde5e421cebcbf019fd6395d3e4f9b9b33948383)]
+- Allow model manager to use non-default term store [[d9daca5](https://github.com/misonou/codeless/commit/d9daca5f92a975dd3c4f39b2d6db2d32908979e9)]
+- Improve `SPModelUsage.EnsureList` to use cache [[c66a9ee](https://github.com/misonou/codeless/commit/c66a9eefb98492ec3613c45d0c3079f1dfb0ce3a)]
+- Improve model performance by reducing requests to fetch list items [[2dae0ff](https://github.com/misonou/codeless/commit/2dae0ff101bcfe6fd9c4e91b23d41760e4e77180)]
+- Improve model list query skipping first N rows [[05f4f1c](https://github.com/misonou/codeless/commit/05f4f1c15ad25f7717d5e42b3cf6be805773b669)]
+- Improve performance by avoiding `SPWeb.AvailableContentTypes` [[ddc94ce](https://github.com/misonou/codeless/commit/ddc94ce2b5bb757608a1b033713d7c21d166f8dc)]
+- Update IQToolkit.dll to latest source
+- Fix site config cached without adding cache policy [[c1bf42c](https://github.com/misonou/codeless/commit/c1bf42c1d57ac9809770b8962e13fd7877081c77)]
+- Fix `PublishingWeb` unable to open web (`FileNotFoundException`) issue due to loading of different `PublishingWeb` in the same HTTP request [[d9ea20c](https://github.com/misonou/codeless/commit/d9ea20c404f2937e4f6e1f26e7659bc9f6b0c512)]
+- Fix model provision issue with class inherit from base class in different assemblies [[9a2e634](https://github.com/misonou/codeless/commit/9a2e63436d39c8585355d14280f47b7697782478)]
+- Fix cmdlet `Get-SPModel` returning results of incorrect content type [[cb0ab53](https://github.com/misonou/codeless/commit/cb0ab5350626e9199846aeaac9ae3e32ecf788da)]
+- Fix possible issue when using assembly redirect [[40f9dbf](https://github.com/misonou/codeless/commit/40f9dbff34d059276256d197a3e907aa0a29b9d6)]
+- Avoid possible issue when creating default principal context and impersonating issues [[46f63e3](https://github.com/misonou/codeless/commit/46f63e3b18694caa5bf98140f914fb7b5e11eba4)]
+- Minor: CAML expression with unbound parameters now can be shown in debug view [[5d9793a](https://github.com/misonou/codeless/commit/5d9793acb2a4fd9e2e50cbee6ef185f5f8f61b64)]
+
+### Development builds
+
+- Dev Branch (as of 2017/10/30)
+
+## Past versions
+
 ### Build 380 (Version 14/15) - 2017/09/22
 
 - Add `CamlExpressionVisitor` (and obsolete `CamlVisitor`) [[1b1f54b](https://github.com/misonou/codeless/commit/1b1f54b84f1825897f194d5ffbf85df6e1ec568d)]
@@ -15,34 +46,6 @@
 - Fix `SPField` bug found in `SPObjectCache` [[16e2801](https://github.com/misonou/codeless/commit/16e2801e05d3ed9f8e91b4ace3cabcd327de355f)]
 - Fix `CamlExpression` joining order [[3b23a14](https://github.com/misonou/codeless/commit/3b23a1426790e47b116c911a4b4e0179d2f2f924)]
 - Fix lookup field target got overwritten when provisioning interface dependent fields to list [[930e657](https://github.com/misonou/codeless/commit/930e65772460d60f3a9d6849623c2c30d2196467)]
-
-### Development builds
-
-- Dev Branch (as of 2017/10/30)
-  - Add `SPListAttribute.Hidden` [[97618bb](https://github.com/misonou/codeless/commit/97618bb36a1c29ad1225f9e59e55c1980b0121cb)]
-  - Add `CamlOrderByFieldRefExpression.Order` [[657676b](https://github.com/misonou/codeless/commit/657676b2ccff2448dddf8c65a216526c2cfac4c9)]
-  - Add `ISPModelManager.Recycle` [[b3e8c8e](https://github.com/misonou/codeless/commit/b3e8c8e77e27c4164a1a98955b7587f9af89a9d1)]
-  - Add `SPModelManager.ExecuteFileOperation` [[d950721](https://github.com/misonou/codeless/commit/d950721fa4d684883f012cbd65f03ad56d969741)]
-  - Add overloads of `SPExtension.EnsureApproved` and `SPExtension.GetCheckOutScope` [[b7a34cd](https://github.com/misonou/codeless/commit/b7a34cd7f13a6b88d53ee97456b5e5ea54611528)]
-  - Add overloads of `Caml.ViewFields` and `Caml.GroupBy` [[7ccd680](https://github.com/misonou/codeless/commit/7ccd680f837f4e0dd590287d09b15569317bcbd3)]
-  - Add support of `Collapse` attribute in CAML `<GroupBy>` expression [[e5d2398](https://github.com/misonou/codeless/commit/e5d23985a1e10b101b4a0f804d7fe6668b772731)/[1c2fc9f](https://github.com/misonou/codeless/commit/1c2fc9ff8967dcd9ecb74a2606fc0e2bd2c75ba3)]
-  - Add support of `<In>` predicate to CAML-to-KQL translation [[664fca6](https://github.com/misonou/codeless/commit/664fca6c08cb3d4dc4e757b7934725bd1c68d64b)]
-  - CAML `<Eq>` and `<Neq>` expression now accepts `null` for binding values [[cde5e42](https://github.com/misonou/codeless/commit/cde5e421cebcbf019fd6395d3e4f9b9b33948383)]
-  - Allow model manager to use non-default term store [[d9daca5](https://github.com/misonou/codeless/commit/d9daca5f92a975dd3c4f39b2d6db2d32908979e9)]
-  - Improve `SPModelUsage.EnsureList` to use cache [[c66a9ee](https://github.com/misonou/codeless/commit/c66a9eefb98492ec3613c45d0c3079f1dfb0ce3a)]
-  - Improve model performance by reducing requests to fetch list items [[2dae0ff](https://github.com/misonou/codeless/commit/2dae0ff101bcfe6fd9c4e91b23d41760e4e77180)]
-  - Improve model list query skipping first N rows [[05f4f1c](https://github.com/misonou/codeless/commit/05f4f1c15ad25f7717d5e42b3cf6be805773b669)]
-  - Improve performance by avoiding `SPWeb.AvailableContentTypes` [[ddc94ce](https://github.com/misonou/codeless/commit/ddc94ce2b5bb757608a1b033713d7c21d166f8dc)]
-  - Update IQToolkit.dll to latest source
-  - Fix site config cached without adding cache policy [[c1bf42c](https://github.com/misonou/codeless/commit/c1bf42c1d57ac9809770b8962e13fd7877081c77)]
-  - Fix `PublishingWeb` unable to open web (`FileNotFoundException`) issue due to loading of different `PublishingWeb` in the same HTTP request [[d9ea20c](https://github.com/misonou/codeless/commit/d9ea20c404f2937e4f6e1f26e7659bc9f6b0c512)]
-  - Fix model provision issue with class inherit from base class in different assemblies [[9a2e634](https://github.com/misonou/codeless/commit/9a2e63436d39c8585355d14280f47b7697782478)]
-  - Fix cmdlet `Get-SPModel` returning results of incorrect content type [[cb0ab53](https://github.com/misonou/codeless/commit/cb0ab5350626e9199846aeaac9ae3e32ecf788da)]
-  - Fix possible issue when using assembly redirect [[40f9dbf](https://github.com/misonou/codeless/commit/40f9dbff34d059276256d197a3e907aa0a29b9d6)]
-  - Avoid possible issue when creating default principal context and impersonating issues [[46f63e3](https://github.com/misonou/codeless/commit/46f63e3b18694caa5bf98140f914fb7b5e11eba4)]
-  - Minor: CAML expression with unbound parameters now can be shown in debug view [[5d9793a](https://github.com/misonou/codeless/commit/5d9793acb2a4fd9e2e50cbee6ef185f5f8f61b64)]
-
-## Past versions
 
 ### Build 379 (Version 14/15) - 2017/08/15
 
