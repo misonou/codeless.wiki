@@ -27,7 +27,9 @@
 
 ### Development builds
 
-- Dev Branch (as of 2017/10/30)
+- Dev Branch (as of 2017/11/30)
+  - Allow loading already cached site config for non-IIS context [[29303b7](https://github.com/misonou/codeless/commit/29303b72ff5e0e32d3dad68efd0802581efe0e5b)]
+  - Fix: CAML `Collapse` attributer not conserved [[2fb4d26](https://github.com/misonou/codeless/commit/2fb4d265781e503989b0afaf045170ac22c3f8c2)]
 
 ## Past versions
 
