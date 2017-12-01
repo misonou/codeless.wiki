@@ -1,5 +1,19 @@
 ## Latest versions
 
+### Build 382 (Version 14/15) - 2017/12/01
+
+  - Allow loading already cached site config for non-IIS context [[29303b7](https://github.com/misonou/codeless/commit/29303b72ff5e0e32d3dad68efd0802581efe0e5b)]
+  - Fix `SPModelManagerBase.CommitChanges` fails to update item [[5451e89](https://github.com/misonou/codeless/commit/5451e89c8d96ccbc9ea9b9a470c199de1b42640b)]
+  - Fix `CamlExpression.GetViewFieldsExpression` [[b06e1d8](https://github.com/misonou/codeless/commit/b06e1d8479dc968b6806c3a36d19bdeb65962072)]
+  - Fix CAML `Collapse` attribute not conserved [[2fb4d26](https://github.com/misonou/codeless/commit/2fb4d265781e503989b0afaf045170ac22c3f8c2)]
+  - Fix possible access denied redirection caused by model manager [[84d5d36](https://github.com/misonou/codeless/commit/84d5d360dca1bb9840cb37daadb6c1f7ff1e8d32)]
+
+### Development builds
+
+- Dev Branch (as of 2017/12/01)
+
+## Past versions
+
 ### Build 381 (Version 14/15) - 2017/11/27
 
 - Add `SPListAttribute.Hidden` [[97618bb](https://github.com/misonou/codeless/commit/97618bb36a1c29ad1225f9e59e55c1980b0121cb)]
@@ -24,14 +38,6 @@
 - Fix possible issue when using assembly redirect [[40f9dbf](https://github.com/misonou/codeless/commit/40f9dbff34d059276256d197a3e907aa0a29b9d6)]
 - Avoid possible issue when creating default principal context and impersonating issues [[46f63e3](https://github.com/misonou/codeless/commit/46f63e3b18694caa5bf98140f914fb7b5e11eba4)]
 - Minor: CAML expression with unbound parameters now can be shown in debug view [[5d9793a](https://github.com/misonou/codeless/commit/5d9793acb2a4fd9e2e50cbee6ef185f5f8f61b64)]
-
-### Development builds
-
-- Dev Branch (as of 2017/11/30)
-  - Allow loading already cached site config for non-IIS context [[29303b7](https://github.com/misonou/codeless/commit/29303b72ff5e0e32d3dad68efd0802581efe0e5b)]
-  - Fix CAML `Collapse` attribute not conserved [[2fb4d26](https://github.com/misonou/codeless/commit/2fb4d265781e503989b0afaf045170ac22c3f8c2)]
-
-## Past versions
 
 ### Build 380 (Version 14/15) - 2017/09/22
 
