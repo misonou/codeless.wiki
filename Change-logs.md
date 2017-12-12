@@ -10,7 +10,11 @@
 
 ### Development builds
 
-- Dev Branch (as of 2017/12/01)
+- Dev Branch (as of 2017/12/12)
+  - Add `SPObjectCacje.TryGetWeb`
+  - Model provision is automatically done only if checksum has been changed
+  - Implements provision of `SPContentTypeAttribute.HiddenInList`
+  - Improve performance by reducing opening web
 
 ## Past versions
 
